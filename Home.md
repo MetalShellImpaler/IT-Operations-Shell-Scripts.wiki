@@ -1,3 +1,4 @@
+```
 IT-Operations-Shell-Scripts/
 ├── Boot into Windows Enterprise/      # Windows Enterprise deployment tools
 ├── Deployment_Scripts/                # Scripts for deploying apps and configuring system settings
@@ -9,3 +10,4 @@ IT-Operations-Shell-Scripts/
 ├── PowerShell-IT-Scripts/             # Advanced PowerShell automation
 ├── LICENSE
 └── README.md
+```
